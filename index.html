@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <h1 class="page-title">Profile Card</h1>
+      </header>
+
+      <article
+        class="profile-card"
+        data-testid="test-profile-card"
+        aria-label="User profile card"
+      >
+        <figure class="profile-card__figure">
+          <img
+            src="https://i.pinimg.com/736x/fa/b6/7f/fab67f62a337ad3d7808b2b4990e0322.jpg"
+            alt="Portrait of Debby"
+            class="profile-card__avatar"
+            data-testid="test-user-avatar"
+          />
+
+          <figcaption class="profile-card__caption">
+            Frontend Developer
+          </figcaption>
+        </figure>
+
+        <div class="profile-card__content">
+          <header class="profile-card__header">
+            <h2 class="profile-card__name" data-testid="test-user-name">
+              Ibekwe Deborah
+            </h2>
+
+            <p class="profile-card__bio" data-testid="test-user-bio">
+              Frontend developer and creative-at-heart based in Nigeria. I build clean, accessible web experiences by day and crochet cozy things by night.
+            </p>
+          </header>
+
+          <section class="profile-card__section">
+            <span class="profile-card__label">
+              Current time (milliseconds)
+            </span>
+
+            <p
+              class="profile-card__time"
+              data-testid="test-user-time"
+              aria-live="polite"
+            >
+              0
+            </p>
+          </section>
+
+          <nav
+            class="profile-card__section"
+            aria-label="Social links"
+            data-testid="test-user-social-links"
+          >
+            <span class="profile-card__label">Social links</span>
+
+            <ul class="profile-card__social-list">
+              <li>
+                <a
+                  href="https://github.com/De-bby4"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-github"
+                >
+                  GitHub
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/deborah-ibekwe-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-linkedin"
+                >
+                  LinkedIn
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://www.instagram.com/debby_crochet019"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-instagram"
+                >
+                  Instagram
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="profile-card__lists">
+            <section
+              class="profile-card__section"
+              data-testid="test-user-hobbies"
+            >
+              <span class="profile-card__label">Hobbies</span>
+
+              <ul class="profile-card__pill-list">
+                <li class="profile-card__pill">Coding</li>
+                <li class="profile-card__pill">Crocheting</li>
+                <li class="profile-card__pill">Being Creative</li>
+              </ul>
+            </section>
+
+            <section
+              class="profile-card__section"
+              data-testid="test-user-dislikes"
+            >
+              <span class="profile-card__label">Dislikes</span>
+
+              <ul class="profile-card__pill-list">
+                <li class="profile-card__pill profile-card__pill--muted">
+                  Slow Wi-Fi
+                </li>
+                <li class="profile-card__pill profile-card__pill--muted">
+                  Messy UI
+                </li>
+                <li class="profile-card__pill profile-card__pill--muted">
+                  Unreadable fonts
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
